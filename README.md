@@ -27,9 +27,9 @@ If this list helps you, please give it a ⭐ — it helps others find it.
 Free, open source status page and uptime monitoring tools you can self-host — alternatives to Statuspage.io, ranked by GitHub stars.
 
 <!-- opensource:start -->
-*Sorted by GitHub stars — last updated 2026-12-07.*
+*Sorted by GitHub stars — last updated 2026-12-14.*
 
-* `⭐ 95.3k` [Uptime-Kuma](https://github.com/louislam/uptime-kuma) - A self-hosted monitoring tool like "Uptime Robot".
+* `⭐ 95.5k` [Uptime-Kuma](https://github.com/louislam/uptime-kuma) - A self-hosted monitoring tool like "Uptime Robot".
 * `⭐ 17.2k` [Upptime](https://github.com/upptime/upptime) - monitor and status page powered by GitHub
 * `⭐ 15.3k` [Cachet](https://cachethq.io/) ([source](https://github.com/cachethq/cachet)) - Laravel based status page system for everyone. [3.x coming soon](https://github.com/cachethq/cachet/discussions/4342).
 * `⭐ 13.1k` [Gatus](https://github.com/TwiN/gatus) - Automated service health dashboard
@@ -48,22 +48,22 @@ Free, open source status page and uptime monitoring tools you can self-host — 
 * `⭐ 2k` [Vigil](https://github.com/valeriansaliou/vigil) - Microservices Status Page. Monitors a distributed infrastructure and sends alerts (Slack, SMS, etc.).
 * `⭐ 1.6k` [StatusOK](https://github.com/sanathp/statusok)
 * `⭐ 1.2k` [Peekaping](https://github.com/0xfurai/peekaping) - A self-hosted uptime monitoring with real-time dashboard, multi-channel notifications, status pages, and analytics.
-* `⭐ 771` [Statsig's Status Page](https://github.com/statsig-io/statuspage) - A simple, pure html/js, zero-dependency status page powered by GitHub Pages and Actions.
+* `⭐ 772` [Statsig's Status Page](https://github.com/statsig-io/statuspage) - A simple, pure html/js, zero-dependency status page powered by GitHub Pages and Actions.
 * `⭐ 730` [Static status](https://github.com/Cyclenerd/static_status) - Bash script to generate a static status page
-* `⭐ 516` [Tinystatus](https://github.com/bderenzo/tinystatus) - A tiny static status page generator (written in pure shell)
+* `⭐ 515` [Tinystatus](https://github.com/bderenzo/tinystatus) - A tiny static status page generator (written in pure shell)
 * `⭐ 479` [health_check](https://github.com/ianheggie/health_check) - Simple health check of Rails app for use with uptime checking sites like newrelic and pingdom
-* `⭐ 430` [Issue Status](https://github.com/tadhglewis/issue-status) - Simple, modern and flexible status page
+* `⭐ 429` [Issue Status](https://github.com/tadhglewis/issue-status) - Simple, modern and flexible status page
 * `⭐ 406` [Server-Status](https://github.com/Pryx/server-status) *(Archived)*
 * `⭐ 281` [Fettle](https://github.com/mehatab/fettle) - An open-source, GitHub-powered status page project utilizing GitHub Pages, Actions, and Issues for real-time updates and incident management.
 * `⭐ 279` [dish](https://github.com/savla-dev/savla-dish) - Simple and fast socket checker written in Go, can be integrated with a Telegram bot
-* `⭐ 234` [Kardio](https://github.com/tmobile/kardio) - Simple Health Status Tool with Rich UI for Services deployed on Kubernetes and other platforms.
+* `⭐ 235` [Kardio](https://github.com/tmobile/kardio) - Simple Health Status Tool with Rich UI for Services deployed on Kubernetes and other platforms.
 * `⭐ 219` [health-monitor-rails](https://github.com/lbeder/health-monitor-rails) - A Rails plugin which provides a health checking and monitoring API of various services and application aspects
 * `⭐ 162` [ClearStatus](https://github.com/weeblrpress/clearstatus) - Hugo-based status page, supports Netlify. Supports events from Github, Gitlab or any git repo with markdown.
-* `⭐ 158` [KubeStellar Console](https://github.com/kubestellar/console) - Multi-cluster Kubernetes management console with built-in cluster health dashboards; provides real-time status monitoring across cloud and edge Kubernetes deployments.
+* `⭐ 157` [KubeStellar Console](https://github.com/kubestellar/console) - Multi-cluster Kubernetes management console with built-in cluster health dashboards; provides real-time status monitoring across cloud and edge Kubernetes deployments.
 * `⭐ 110` [Statusimo](https://github.com/EvotecIT/Statusimo) - A PowerShell module that is able to generate a status page entirely from PowerShell.
 * `⭐ 106` [status-page](https://github.com/rails-engine/status-page) - Mountable status page for your Rails application, to check Cache, Redis, Sidekiq
 * `⭐ 73` [Statusphere](https://github.com/metoro-io/statusphere) - Api-first status page aggregator
-* `⭐ 69` [Uptimepage](https://uptimepage.dev) ([source](https://github.com/uptimepage/uptimepage)) - Rust-based self-hosted monitoring and public status pages. Auto-opened incidents and IaC via Terraform, REST API and MCP.
+* `⭐ 70` [Uptimepage](https://uptimepage.dev) ([source](https://github.com/uptimepage/uptimepage)) - Rust-based self-hosted monitoring and public status pages. Auto-opened incidents and IaC via Terraform, REST API and MCP.
 * `⭐ 64` [aPulse](https://github.com/ybouane/aPulse) - A One-File Nodejs Server Status Monitoring Tool.
 * `⭐ 54` [django-statusboard](https://github.com/edigiacomo/django-statusboard) - Django status page application with browser and REST interface.
 * `⭐ 41` [YASP](https://yasp.io) ([source](https://github.com/Hostzero-GmbH/yet-another-status-page)) - Yet Another Status Page based on Next.JS and Payload CMS. SMTP and Twilio integrations. One-click hostable on Vercel.
