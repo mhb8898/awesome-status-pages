@@ -27,12 +27,12 @@ If this list helps you, please give it a ⭐ — it helps others find it.
 Free, open source status page and uptime monitoring tools you can self-host — alternatives to Statuspage.io, ranked by GitHub stars.
 
 <!-- opensource:start -->
-*Sorted by GitHub stars — last updated 2026-12-14.*
+*Sorted by GitHub stars — last updated 2026-12-21.*
 
-* `⭐ 95.5k` [Uptime-Kuma](https://github.com/louislam/uptime-kuma) - A self-hosted monitoring tool like "Uptime Robot".
+* `⭐ 95.8k` [Uptime-Kuma](https://github.com/louislam/uptime-kuma) - A self-hosted monitoring tool like "Uptime Robot".
 * `⭐ 17.2k` [Upptime](https://github.com/upptime/upptime) - monitor and status page powered by GitHub
 * `⭐ 15.3k` [Cachet](https://cachethq.io/) ([source](https://github.com/cachethq/cachet)) - Laravel based status page system for everyone. [3.x coming soon](https://github.com/cachethq/cachet/discussions/4342).
-* `⭐ 13.1k` [Gatus](https://github.com/TwiN/gatus) - Automated service health dashboard
+* `⭐ 13.2k` [Gatus](https://github.com/TwiN/gatus) - Automated service health dashboard
 * `⭐ 11.2k` [Checkmate](https://github.com/bluewave-labs/Checkmate) - (previously "BlueWave Uptime") Checkmate is an open-source, self-hosted monitoring tool built with React.js, Node.js, and MongoDB, designed to track server uptime, response times, and incidents in real-time, featuring a modern UI. Additionally, Checkmate supports E-mail, Webhook, Discord and Slack notifications and has a multi-language frontend.
 * `⭐ 9.3k` [OpenStatus](https://www.openstatus.dev) ([source](https://github.com/openstatusHQ/openstatus)) - Opensource uptime monitoring with status pages with hosted service
 * `⭐ 7.9k` [OneUptime](https://oneuptime.com/product/status-page) ([source](https://github.com/OneUptime/oneuptime)) - OneUptime public and private status pages
@@ -52,21 +52,21 @@ Free, open source status page and uptime monitoring tools you can self-host — 
 * `⭐ 730` [Static status](https://github.com/Cyclenerd/static_status) - Bash script to generate a static status page
 * `⭐ 515` [Tinystatus](https://github.com/bderenzo/tinystatus) - A tiny static status page generator (written in pure shell)
 * `⭐ 479` [health_check](https://github.com/ianheggie/health_check) - Simple health check of Rails app for use with uptime checking sites like newrelic and pingdom
-* `⭐ 429` [Issue Status](https://github.com/tadhglewis/issue-status) - Simple, modern and flexible status page
-* `⭐ 406` [Server-Status](https://github.com/Pryx/server-status) *(Archived)*
-* `⭐ 281` [Fettle](https://github.com/mehatab/fettle) - An open-source, GitHub-powered status page project utilizing GitHub Pages, Actions, and Issues for real-time updates and incident management.
+* `⭐ 432` [Issue Status](https://github.com/tadhglewis/issue-status) - Simple, modern and flexible status page
+* `⭐ 407` [Server-Status](https://github.com/Pryx/server-status) *(Archived)*
+* `⭐ 282` [Fettle](https://github.com/mehatab/fettle) - An open-source, GitHub-powered status page project utilizing GitHub Pages, Actions, and Issues for real-time updates and incident management.
 * `⭐ 279` [dish](https://github.com/savla-dev/savla-dish) - Simple and fast socket checker written in Go, can be integrated with a Telegram bot
 * `⭐ 235` [Kardio](https://github.com/tmobile/kardio) - Simple Health Status Tool with Rich UI for Services deployed on Kubernetes and other platforms.
 * `⭐ 219` [health-monitor-rails](https://github.com/lbeder/health-monitor-rails) - A Rails plugin which provides a health checking and monitoring API of various services and application aspects
 * `⭐ 162` [ClearStatus](https://github.com/weeblrpress/clearstatus) - Hugo-based status page, supports Netlify. Supports events from Github, Gitlab or any git repo with markdown.
-* `⭐ 157` [KubeStellar Console](https://github.com/kubestellar/console) - Multi-cluster Kubernetes management console with built-in cluster health dashboards; provides real-time status monitoring across cloud and edge Kubernetes deployments.
+* `⭐ 160` [KubeStellar Console](https://github.com/kubestellar/console) - Multi-cluster Kubernetes management console with built-in cluster health dashboards; provides real-time status monitoring across cloud and edge Kubernetes deployments.
 * `⭐ 110` [Statusimo](https://github.com/EvotecIT/Statusimo) - A PowerShell module that is able to generate a status page entirely from PowerShell.
 * `⭐ 106` [status-page](https://github.com/rails-engine/status-page) - Mountable status page for your Rails application, to check Cache, Redis, Sidekiq
+* `⭐ 75` [Uptimepage](https://uptimepage.dev) ([source](https://github.com/uptimepage/uptimepage)) - Rust-based self-hosted monitoring and public status pages. Auto-opened incidents and IaC via Terraform, REST API and MCP.
 * `⭐ 73` [Statusphere](https://github.com/metoro-io/statusphere) - Api-first status page aggregator
-* `⭐ 70` [Uptimepage](https://uptimepage.dev) ([source](https://github.com/uptimepage/uptimepage)) - Rust-based self-hosted monitoring and public status pages. Auto-opened incidents and IaC via Terraform, REST API and MCP.
 * `⭐ 64` [aPulse](https://github.com/ybouane/aPulse) - A One-File Nodejs Server Status Monitoring Tool.
 * `⭐ 54` [django-statusboard](https://github.com/edigiacomo/django-statusboard) - Django status page application with browser and REST interface.
-* `⭐ 41` [YASP](https://yasp.io) ([source](https://github.com/Hostzero-GmbH/yet-another-status-page)) - Yet Another Status Page based on Next.JS and Payload CMS. SMTP and Twilio integrations. One-click hostable on Vercel.
+* `⭐ 42` [YASP](https://yasp.io) ([source](https://github.com/Hostzero-GmbH/yet-another-status-page)) - Yet Another Status Page based on Next.JS and Payload CMS. SMTP and Twilio integrations. One-click hostable on Vercel.
 * `⭐ 33` [AIWatch](https://github.com/bentleypark/aiwatch) - Open-source dashboard for monitoring third-party AI services (31 services including Claude, OpenAI, Gemini, Mistral, Groq) with reliability scoring, incident analysis, and Discord/Slack alerts. Built on Cloudflare Workers + KV. Live demo at https://ai-watch.dev. AGPL-3.0.
 * `⭐ 31` [GitHub Status Page](https://github.com/Bullrich/Status-Page) - GitHub powered status page utilizing GitHub Actions to fetch metrics, issues to generate report incidents and GitHub pages for hosting.
 * `⭐ 29` [Pagetron](https://github.com/agrrh/pagetron) - Status page generator, based on Prometheus, designed to be deployed to Kubernetes clusters

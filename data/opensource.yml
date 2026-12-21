@@ -12,12 +12,12 @@
   url: https://cachethq.io/
   repo: cachethq/cachet
   description: Laravel based status page system for everyone. [3.x coming soon](https://github.com/cachethq/cachet/discussions/4342).
-  stars: 15271
+  stars: 15275
 - name: Checkmate
   url: https://github.com/bluewave-labs/Checkmate
   repo: bluewave-labs/Checkmate
   description: (previously "BlueWave Uptime") Checkmate is an open-source, self-hosted monitoring tool built with React.js, Node.js, and MongoDB, designed to track server uptime, response times, and incidents in real-time, featuring a modern UI. Additionally, Checkmate supports E-mail, Webhook, Discord and Slack notifications and has a multi-language frontend.
-  stars: 11175
+  stars: 11186
 - name: ClearStatus
   url: https://github.com/weeblrpress/clearstatus
   repo: weeblrpress/clearstatus
@@ -38,7 +38,7 @@
   url: https://github.com/cstate/cstate
   repo: cstate/cstate
   description: Simple, dev friendly, and free to host (Netlify & GitHub Pages)
-  stars: 2910
+  stars: 2909
 - name: dish
   url: https://github.com/savla-dev/savla-dish
   repo: thevxn/dish
@@ -53,12 +53,12 @@
   url: https://github.com/mehatab/fettle
   repo: mehatab/fettle
   description: An open-source, GitHub-powered status page project utilizing GitHub Pages, Actions, and Issues for real-time updates and incident management.
-  stars: 281
+  stars: 282
 - name: Gatus
   url: https://github.com/TwiN/gatus
   repo: TwiN/gatus
   description: Automated service health dashboard
-  stars: 13136
+  stars: 13187
 - name: GitHub Status Page
   url: https://github.com/Bullrich/Status-Page
   repo: Bullrich/Status-Page
@@ -78,12 +78,12 @@
   url: https://github.com/dromara/hertzbeat
   repo: apache/hertzbeat
   description: An open source, real-time monitoring system with agentless, cluster, prometheus-compatible, custom and status page.
-  stars: 7500
+  stars: 7506
 - name: Issue Status
   url: https://github.com/tadhglewis/issue-status
   repo: tadhglewis/issue-status
   description: Simple, modern and flexible status page
-  stars: 429
+  stars: 432
 - name: Kardio
   url: https://github.com/tmobile/kardio
   repo: tmobile/kardio
@@ -100,7 +100,7 @@
   url: https://monitoror.com/
   repo: monitoror/monitoror
   description: monitoring wallboard
-  stars: 4394
+  stars: 4396
 - name: MOSSboard
   url: https://github.com/lanbugs/mossboard
   repo: lanbugs/mossboard
@@ -115,12 +115,12 @@
   url: https://oneuptime.com/product/status-page
   repo: OneUptime/oneuptime
   description: OneUptime public and private status pages
-  stars: 7894
+  stars: 7904
 - name: OpenStatus
   url: https://www.openstatus.dev
   repo: openstatusHQ/openstatus
   description: Opensource uptime monitoring with status pages with hosted service
-  stars: 9309
+  stars: 9327
 - name: Pagetron
   url: https://github.com/agrrh/pagetron
   repo: agrrh/pagetron
@@ -130,7 +130,7 @@
   url: https://github.com/Pryx/server-status
   repo: server-status-project/server-status
   description: null
-  stars: 406
+  stars: 407
   archived: true
 - name: StashBoard
   url: http://www.stashboard.org/
@@ -148,7 +148,7 @@
   url: https://github.com/statping-ng/statping-ng
   repo: statping-ng/statping-ng
   description: Actively maintained fork of [statping/statping](https://github.com/statping/statping)
-  stars: 1995
+  stars: 1993
 - name: Statsig's Status Page
   url: https://github.com/statsig-io/statuspage
   repo: statsig-io/statuspage
@@ -159,7 +159,7 @@
   repo: juliomrqz/statusfy
   description: null
   discontinued: true
-  stars: 2618
+  stars: 2615
   archived: true
 - name: StatusOK
   url: https://github.com/sanathp/statusok
@@ -213,7 +213,7 @@
   url: https://github.com/upptime/upptime
   repo: upptime/upptime
   description: monitor and status page powered by GitHub
-  stars: 17231
+  stars: 17239
 - name: Uptimon
   url: https://github.com/RatherLogical/Uptimon
   repo: RatherLogical/Uptimon
@@ -223,22 +223,22 @@
   url: https://github.com/louislam/uptime-kuma
   repo: louislam/uptime-kuma
   description: A self-hosted monitoring tool like "Uptime Robot".
-  stars: 95549
+  stars: 95768
 - name: Uptimepage
   url: https://uptimepage.dev
   repo: uptimepage/uptimepage
   description: Rust-based self-hosted monitoring and public status pages. Auto-opened incidents and IaC via Terraform, REST API and MCP.
-  stars: 70
+  stars: 75
 - name: Peekaping
   url: https://github.com/0xfurai/peekaping
   repo: 0xfurai/peekaping
   description: A self-hosted uptime monitoring with real-time dashboard, multi-channel notifications, status pages, and analytics.
-  stars: 1245
+  stars: 1248
 - name: Vigil
   url: https://github.com/valeriansaliou/vigil
   repo: valeriansaliou/vigil
   description: Microservices Status Page. Monitors a distributed infrastructure and sends alerts (Slack, SMS, etc.).
-  stars: 1953
+  stars: 1955
 - name: WM Website Status
   url: https://gitlab.com/WEB-Manufaktur/website-status-php-script
   repo: null
@@ -247,27 +247,27 @@
   url: https://github.com/eidam/cf-workers-status-page
   repo: eidam/cf-workers-status-page
   description: Cloudflare Workers (completely on the edge) powered monitoring & status page.
-  stars: 2813
+  stars: 2815
 - name: UptimeFlare
   url: https://github.com/lyc8503/UptimeFlare
   repo: lyc8503/UptimeFlare
   description: Another monitoring & status page completely powered by Cloudflare Workers & Pages.
-  stars: 3981
+  stars: 3991
 - name: Kener
   url: https://kener.ing/
   repo: rajnandan1/kener
   description: A SvelteKit + Node.js status page with incident management.
-  stars: 5295
+  stars: 5303
 - name: YASP
   url: https://yasp.io
   repo: Hostzero-GmbH/yet-another-status-page
   description: Yet Another Status Page based on Next.JS and Payload CMS. SMTP and Twilio integrations. One-click hostable on Vercel.
-  stars: 41
+  stars: 42
 - name: KubeStellar Console
   url: https://github.com/kubestellar/console
   repo: kubestellar/console
   description: Multi-cluster Kubernetes management console with built-in cluster health dashboards; provides real-time status monitoring across cloud and edge Kubernetes deployments.
-  stars: 157
+  stars: 160
 - name: upbeat
   url: https://github.com/Jubstaaa/upbeat
   repo: Jubstaaa/upbeat
